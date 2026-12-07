@@ -38,7 +38,7 @@ export default function Hero() {
 
       <motion.div className="container hero-in" style={{ y: textY, opacity: fade }}>
         <motion.div className="hero-tag" {...fadeUp(0.1)}>
-          <span className="pulse" /> Established 2004 · Antaliya GIDC, Bilimora, Gujarat
+          <span className="pulse" /> Established 1999 · Antaliya GIDC, Bilimora, Gujarat
         </motion.div>
 
         <h1 className="hero-title" aria-label="Brass components. Made to your drawings.">
@@ -47,7 +47,7 @@ export default function Hero() {
         </h1>
 
         <motion.p className="hero-sub" {...fadeUp(1.0)}>
-          From conventional lathes in 2004 to three CNC turning machines today, we make custom brass fittings and turned components to your drawings and specifications.
+          From conventional lathes in 1999 to three CNC turning machines today, we make custom brass fittings and turned components to your drawings and specifications.
         </motion.p>
 
         <motion.div className="hero-actions" {...fadeUp(1.15)}>

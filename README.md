@@ -104,7 +104,7 @@ After deployment, manually submit a real valid enquiry to verify delivery. That 
 ## Company details
 
 - **Location:** Antaliya GIDC, Bilimora, Gujarat, India
-- **Established:** 2004
+- **Established:** 1999
 - **Products:** Custom brass fittings and turned components made to customer drawings
 - **Materials:** Brass, SS304, SS316, mild steel, aluminium, and selected engineering plastics
 - **Threads:** BSP, metric, UNF, and NPT

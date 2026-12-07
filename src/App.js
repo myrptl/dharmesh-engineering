@@ -32,7 +32,7 @@ export default function App() {
       <footer className="footer">
         <div className="container footer-in">
           <div className="brand"><Logo size={30} /><span><b>DHARMESH</b> ENGINEERING</span></div>
-          <p>Antaliya GIDC, Bilimora, Gujarat, India · Established 2004</p>
+          <p>Antaliya GIDC, Bilimora, Gujarat, India · Established 1999</p>
           <p>© 2026 Dharmesh Engineering. All rights reserved.</p>
         </div>
       </footer>

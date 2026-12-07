@@ -8,9 +8,9 @@ export const NAV = [
 
 export const TIMELINE = [
   {
-    year: '2004',
+    year: '1999',
     title: 'Where it began',
-    text: 'Dharmesh Engineering began in 2004 with conventional lathes, capstan lathes and drilling machines. From these beginnings, the business developed its manufacturing experience and established its place in precision component production.',
+    text: 'Dharmesh Engineering began in 1999 with conventional lathes, capstan lathes and drilling machines. From these beginnings, the business developed its manufacturing experience and established its place in precision component production.',
   },
   {
     year: '2014',
@@ -81,7 +81,7 @@ export const MARQUEE_ITEMS = [
 ]
 
 export const STATS = [
-  { n: 2004, label: 'Year established', raw: true },
+  { n: 1999, label: 'Year established', raw: true },
   { n: 3, label: 'CNC turning machines' },
   { n: 12, label: 'People on our team' },
   { n: 2014, label: 'Exporting to Australia since', raw: true },

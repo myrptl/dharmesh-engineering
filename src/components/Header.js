@@ -40,7 +40,7 @@ export default function Header() {
           <Logo />
           <span>
             <b>DHARMESH</b> ENGINEERING
-            <small>Precision turned components · Since 2004</small>
+            <small>Precision turned components · Since 1999</small>
           </span>
         </a>
 
